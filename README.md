@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>吉林大学通信工程在读 · Agent Harness &amp; AI Infra 探索者</b><br />
-  ~~ 让字节和心跳一起跳动 ~~ 。心脏跳不动了，课太多了。夜の余白に、夢を。
+  ~~ 0.0 ~~ 。心脏跳不动了，课太多了。夜の余白に、夢を。
 </p>
 
 <p align="center">
@@ -104,8 +104,7 @@ More experiments: **[offline skills & loops](https://github.com/Mola-maker/astrb
 
 ## 🌙 After the terminal
 
-ZUTOMAYO、椎名林檎、EGOIST；长跑、羽毛球；装机、拆电器，以及偶尔的恐怖游戏。
-在试错里前进：做出来、看见问题，再把它改好。也可以把耳机分你一半，喵。
+ZUTOMAYO、椎名林檎、EGOIST；长跑、羽毛球；
 
 ---
 
